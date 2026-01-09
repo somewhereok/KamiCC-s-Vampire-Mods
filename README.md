@@ -7,7 +7,7 @@ Requirements:
 - See individual mods if they require anything else.
 
 
-Individual mods:
+Individual mods (general summary):
 1. Natural Vampire mod set
    - Natural Vampire trait (obtain it via reading Madman of the Woods book, witnessing/interacting with another Natural Vampire, or with a debug cheat)
    - Drinking interactions: drink from vampires with and without permission, vampire plasma exchange, drink from other sims which normal game wouldn't allow, drink with permission from neck, sim death from drinking is possible
